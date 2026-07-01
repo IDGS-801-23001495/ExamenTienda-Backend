@@ -1,0 +1,6 @@
+@TiendaTonoAPI_HostAddress = http://localhost:5058
+
+GET {{TiendaTonoAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
